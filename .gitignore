@@ -1,0 +1,7 @@
+build/
+.qtcreator/
+.vscode/
+*.exe
+*.obj
+*.log
+highscore.txt
